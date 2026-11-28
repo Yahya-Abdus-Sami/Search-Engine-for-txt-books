@@ -1,0 +1,14 @@
+AND | sun sea beach boat sailing 
+AND | sun sailing sailboat boat adventure
+AND | vampire dracula monster
+AND | war peace
+AND | war peace adventure travel
+NEG | love | - death
+NEG | love death | - pain
+AND | how to
+AND | timmy
+AND | timothy
+AND | adventure sea travel
+AND | gulliver lilliput travel
+AND | gulliver
+AND | sea adventure pirates 

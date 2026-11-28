@@ -1,0 +1,6 @@
+{
+  "code-runner.executorMap": {
+    "cpp": "cd $dir && g++ -std=c++17 -Wall -Wextra -pedantic search_engine.cpp Inverted_index.cpp book_tokeniser.cpp book_reader.cpp -o search_engine.exe && .\\search_engine.exe"
+  },
+  "code-runner.fileDirectoryAsCwd": true
+}

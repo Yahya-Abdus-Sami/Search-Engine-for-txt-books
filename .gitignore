@@ -1,0 +1,28 @@
+# Build outputs / binaries
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.dll
+*.lib
+*.exp
+g++
+
+# Editor / IDE
+.vscode/
+*.code-workspace
+
+# Temporary / local files
+tempCodeRunnerFile.cpp
+*.tmp
+*.log
+
+# Runtime/generated data
+history.txt
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
